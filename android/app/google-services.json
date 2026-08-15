@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "716435242964",
+    "project_id": "linkedin-d0b4b",
+    "storage_bucket": "linkedin-d0b4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:716435242964:android:676faf9cc72fff19676041",
+        "android_client_info": {
+          "package_name": "com.example.linkedin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7UTtE4QKF4iwXohnpBq_56hi7QpP3-Mg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
